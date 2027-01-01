@@ -43,3 +43,11 @@ directory is inside a Git working tree.
 - Language icons identify JavaScript, Python, Rust, Go, and PHP projects.
 - Frameworks use 🟩, clients use 🔥, and JavaScript runtime details use 👟.
 - Git branch and local-branch information uses 🌿.
+
+## Donations
+
+- CashApp: `$JHeroGR`
+
+## License
+
+- GNU GPLv3 
