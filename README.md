@@ -31,6 +31,10 @@ Language detection uses `package.json`, `pyproject.toml`, `Cargo.toml`,
 `go.mod`, or `composer.json`. Git information is shown when the current
 directory is inside a Git working tree. 
 
+## Video Upload
+
+https://github.com/user-attachments/assets/4d53ef4a-413d-446d-8963-cee54b8b4673
+
 ## Requirements
 
 - Bash, since the script uses Bash-specific prompt and shell features.
