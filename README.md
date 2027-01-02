@@ -3,6 +3,8 @@
 `project-prompt.sh` is a Bash prompt helper that shows project details and Git
 information while you work inside the project containing the script.
 
+<img width="934" height="190" alt="Screenshot 2027-01-01 181516" src="https://github.com/user-attachments/assets/5c37de55-d293-422a-8377-6ae3796ce43b" />
+
 ## Usage
 
 Source the script into an interactive Bash shell:
@@ -31,7 +33,7 @@ Language detection uses `package.json`, `pyproject.toml`, `Cargo.toml`,
 `go.mod`, or `composer.json`. Git information is shown when the current
 directory is inside a Git working tree. 
 
-## Video Upload
+## Showcase
 
 https://github.com/user-attachments/assets/4d53ef4a-413d-446d-8963-cee54b8b4673
 
